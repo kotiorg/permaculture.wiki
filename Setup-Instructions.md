@@ -1,0 +1,1 @@
+This page is for details regarding the setup instructions of this project
